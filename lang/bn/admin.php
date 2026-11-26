@@ -1,0 +1,67 @@
+<?php
+
+return [
+    'users_title' => 'ইউজার',
+    'courses_title' => 'কোর্স',
+    'categories_title' => 'ক্যাটাগরি',
+    'reports_title' => 'রিপোর্ট',
+    'add_user' => 'নতুন ইউজার',
+    'add_course' => 'নতুন কোর্স',
+    'add_category' => 'নতুন ক্যাটাগরি',
+    'edit_user' => 'ইউজার এডিট',
+    'edit_course' => 'কোর্স এডিট',
+    'edit_category' => 'ক্যাটাগরি এডিট',
+
+    'edit' => 'এডিট',
+    'delete' => 'মুছুন',
+    'save' => 'সেভ করুন',
+    'cancel' => 'বাতিল',
+    'search' => 'খুঁজুন',
+    'search_users' => 'নাম বা ইমেইল দিয়ে খুঁজুন',
+    'all_roles' => 'সব ধরনের ইউজার',
+    'actions' => 'কাজ',
+    'confirm_delete' => 'আপনি কি নিশ্চিত, এটি মুছে ফেলতে চান?',
+    'no_data' => 'এখনো কিছু নেই।',
+    'view_all' => 'সব দেখুন',
+
+    'joined' => 'যোগ দিয়েছেন',
+    'status' => 'অবস্থা',
+    'price' => 'মূল্য (টাকা)',
+    'level' => 'লেভেল',
+    'category' => 'ক্যাটাগরি',
+    'teacher' => 'শিক্ষক',
+    'title_en' => 'শিরোনাম (English)',
+    'title_bn' => 'শিরোনাম (বাংলা)',
+    'description' => 'বিবরণ',
+    'courses_count' => 'কোর্স',
+    'no_category' => 'ক্যাটাগরি নেই',
+    'no_teacher' => 'দেওয়া হয়নি',
+    'free' => 'ফ্রি',
+    'password_hint' => 'পুরনো পাসওয়ার্ড রাখতে ফাঁকা রাখুন',
+    'select' => 'বেছে নিন',
+
+    'saved' => 'সফলভাবে সেভ হয়েছে।',
+    'deleted' => 'সফলভাবে মুছে ফেলা হয়েছে।',
+    'cannot_delete_self' => 'আপনি নিজের অ্যাকাউন্ট মুছতে পারবেন না।',
+
+    'level_beginner' => 'শুরুর স্তর',
+    'level_intermediate' => 'মধ্যম স্তর',
+    'level_advanced' => 'উচ্চ স্তর',
+    'status_draft' => 'খসড়া',
+    'status_published' => 'প্রকাশিত',
+
+    'cat_name_en' => 'নাম (English)',
+    'cat_name_bn' => 'নাম (বাংলা)',
+
+    'recent_users' => 'নতুন ইউজার',
+    'recent_courses' => 'নতুন কোর্স',
+    'quick_actions' => 'দ্রুত কাজ',
+
+    'rep_roles' => 'ধরন অনুযায়ী ইউজার',
+    'rep_status' => 'অবস্থা অনুযায়ী কোর্স',
+    'rep_categories' => 'ক্যাটাগরি অনুযায়ী কোর্স',
+    'total' => 'মোট',
+
+    'v_number' => 'সঠিক সংখ্যা দিন।',
+    'v_max' => 'লেখাটি অনেক বড় হয়ে গেছে।',
+];

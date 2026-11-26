@@ -1,0 +1,92 @@
+<?php
+
+return [
+    'hero_tag' => 'Live classes, every day',
+    'browse_courses' => 'Browse courses',
+    'live' => 'LIVE',
+    'join_now' => 'Join now',
+    'live_title' => 'Modern JavaScript Essentials',
+
+    'f1_t' => 'Live and recorded', 'f1_d' => 'Watch live or catch up later',
+    'f2_t' => 'Expert teachers',   'f2_d' => 'Learn from working professionals',
+    'f3_t' => 'Lifetime access',   'f3_d' => 'Your courses stay with you',
+    'f4_t' => 'Certificates',      'f4_d' => 'Get one after you finish',
+    'f5_t' => 'Always here',       'f5_d' => 'Support whenever you need it',
+
+    'popular_title' => 'Popular courses',
+    'popular_sub' => 'Pick a course and start learning today',
+    'view_all' => 'View all courses',
+    'lessons' => 'lessons',
+    'students' => 'students',
+    'bestseller' => 'Bestseller',
+    'enroll' => 'See course',
+
+    'course' => [
+        'java'    => ['t' => 'Java Programming',   's' => 'From beginner to pro'],
+        'laravel' => ['t' => 'PHP and Laravel',    's' => 'Build modern web apps'],
+        'web'     => ['t' => 'HTML and CSS',       's' => 'Create stunning websites'],
+        'excel'   => ['t' => 'Microsoft Excel',    's' => 'The complete guide'],
+        'js'      => ['t' => 'JavaScript',         's' => 'Make pages interactive'],
+        'python'  => ['t' => 'Python Programming', 's' => 'Start with the basics'],
+    ],
+
+    'st_students' => 'Happy students',
+    'st_courses' => 'Online courses',
+    'st_success' => 'Success rate',
+    'st_rating' => 'Student rating',
+
+    'about_title' => 'Your trusted online learning partner',
+    'about_text' => 'EduPro is a modern learning platform where you can learn programming, web development and more, anytime and anywhere. Our mission is to make quality education available to everyone.',
+    'learn_more' => 'Learn more',
+    'p1' => 'Expert teachers',
+    'p2' => 'Flexible learning',
+    'p3' => 'Lifetime access',
+    'p4' => 'Affordable price',
+
+    'test_title' => 'What our students say',
+    'test_sub' => 'Real stories from our learners',
+    'tq1' => 'EduPro helped me learn Java from scratch. Now I feel confident writing programs.',
+    'tq2' => 'Great platform. The video quality and the teaching style are excellent.',
+    'tq3' => 'Very helpful for my web development journey. Highly recommended.',
+
+    'faq_title' => 'Frequently asked questions',
+    'faq_sub' => 'Quick answers to common questions',
+    'q1' => 'Are there free courses?', 'a1' => 'Yes. Some courses are free. Paid courses show their price on the course page.',
+    'q2' => 'Do I get a certificate?', 'a2' => 'Yes. You receive a certificate after you complete a course.',
+    'q3' => 'Can I learn on my phone?', 'a3' => 'Yes. The website works on phones, tablets and computers.',
+    'q4' => 'How do I contact support?', 'a4' => 'Use the contact page or write to us by email. We reply as soon as we can.',
+
+    'cta_title' => 'Ready to start learning?',
+    'cta_sub' => 'Create a free account and join your first class today.',
+
+    'quick_links' => 'Quick links',
+    'top_courses' => 'Top courses',
+    'support' => 'Support',
+    'contact_us' => 'Contact us',
+    'faq' => 'FAQ',
+    'help_center' => 'Help center',
+    'terms' => 'Terms and conditions',
+    'privacy' => 'Privacy policy',
+    'rights' => 'All rights reserved.',
+    'address' => 'Dhaka, Bangladesh',
+
+    'courses_page_title' => 'All courses',
+    'courses_page_sub' => 'Choose what you want to learn next',
+
+    'about_page_title' => 'About EduPro',
+    'about_page_sub' => 'Learning that fits your life',
+    'mission_t' => 'Our mission',
+    'mission_d' => 'To make quality education reachable for every learner, wherever they live.',
+    'vision_t' => 'What we offer',
+    'vision_d' => 'Live classes, recorded lessons, assignments, quizzes and certificates in one place.',
+    'values_t' => 'How we teach',
+    'values_d' => 'Small steps, real practice and teachers who answer your questions.',
+
+    'contact_title' => 'Contact us',
+    'contact_sub' => 'Send a message and we will get back to you',
+    'c_name' => 'Your name',
+    'c_message' => 'Message',
+    'c_send' => 'Send message',
+    'c_sent' => 'Message sent. We will reply soon.',
+    'c_info' => 'Get in touch',
+];

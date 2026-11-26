@@ -1,0 +1,47 @@
+/* Student প্যানেল ও সার্টিফিকেট */
+.course-row{display:flex;align-items:center;gap:16px;padding:14px 12px;border-radius:12px;color:var(--text)}
+.course-row:hover{background:var(--mint);color:var(--text)}
+.course-row .pct{font-weight:700;color:var(--teal);min-width:48px;text-align:right}
+
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lesson-notes,.answer-box{white-space:pre-wrap;line-height:1.7}
+.answer-box{background:var(--mint);border-radius:10px;padding:14px 16px}
+
+.lesson-list{display:flex;flex-direction:column}
+.lesson-item{display:flex;gap:10px;align-items:center;padding:12px 18px;color:var(--text);border-bottom:1px solid var(--line)}
+.lesson-item:hover{background:var(--mint);color:var(--text)}
+.lesson-item.active{background:var(--mint);font-weight:600;border-left:4px solid var(--orange)}
+.text-done{color:var(--teal)}
+
+.quiz-opt{display:flex;align-items:center;gap:12px;padding:10px 14px;margin-bottom:8px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer}
+.quiz-opt:hover{border-color:var(--teal)}
+.quiz-opt.opt-right{border-color:#16A34A;background:#DCFCE7}
+.quiz-opt.opt-wrong{border-color:#DC2626;background:#FEE2E2}
+.quiz-opt .form-check-input:checked{background-color:var(--teal);border-color:var(--teal)}
+
+.cert-icon{font-size:3rem;color:var(--orange)}
+
+/* সার্টিফিকেট পেজ */
+.cert-body{background:var(--paper);min-height:100vh;padding:24px}
+.cert-tools{max-width:980px;margin:0 auto 16px;display:flex;justify-content:space-between}
+.certificate{max-width:980px;margin:0 auto;background:#fff;padding:16px;border:6px solid var(--ink);border-radius:6px}
+.cert-inner{border:2px solid var(--orange);padding:48px 40px;text-align:center}
+.cert-logo{font-size:1.6rem;font-weight:700;color:var(--ink)}
+.cert-logo i{color:var(--orange)}
+.cert-inner h1{font-size:2.6rem;color:var(--teal);margin:18px 0 22px;font-weight:700}
+.cert-small{color:var(--muted);font-size:1.1rem;margin:0}
+.cert-name{font-size:2.4rem;font-weight:700;color:var(--ink);margin:12px auto;padding:0 24px 8px;border-bottom:2px solid var(--line);display:inline-block;min-width:60%}
+.cert-course{font-size:1.9rem;font-weight:700;color:var(--orange);margin:12px 0 34px}
+.cert-foot{display:flex;justify-content:space-between;align-items:center;max-width:640px;margin:0 auto}
+.cert-foot small{display:block;color:var(--muted)}
+.cert-foot strong{font-size:1.1rem}
+.cert-seal{font-size:3.4rem;color:var(--teal)}
+.cert-teacher{margin:24px 0 0;color:var(--muted)}
+
+@media print{
+  .no-print{display:none !important}
+  .cert-body{background:#fff;padding:0}
+  .certificate{border-width:6px}
+  @page{size:A4 landscape;margin:10mm}
+}

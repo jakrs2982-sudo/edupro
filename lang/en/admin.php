@@ -1,0 +1,67 @@
+<?php
+
+return [
+    'users_title' => 'Users',
+    'courses_title' => 'Courses',
+    'categories_title' => 'Categories',
+    'reports_title' => 'Reports',
+    'add_user' => 'Add user',
+    'add_course' => 'Add course',
+    'add_category' => 'Add category',
+    'edit_user' => 'Edit user',
+    'edit_course' => 'Edit course',
+    'edit_category' => 'Edit category',
+
+    'edit' => 'Edit',
+    'delete' => 'Delete',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'search' => 'Search',
+    'search_users' => 'Search by name or email',
+    'all_roles' => 'All roles',
+    'actions' => 'Actions',
+    'confirm_delete' => 'Are you sure you want to delete this?',
+    'no_data' => 'Nothing here yet.',
+    'view_all' => 'View all',
+
+    'joined' => 'Joined',
+    'status' => 'Status',
+    'price' => 'Price (BDT)',
+    'level' => 'Level',
+    'category' => 'Category',
+    'teacher' => 'Teacher',
+    'title_en' => 'Title (English)',
+    'title_bn' => 'Title (Bangla)',
+    'description' => 'Description',
+    'courses_count' => 'Courses',
+    'no_category' => 'No category',
+    'no_teacher' => 'Not assigned',
+    'free' => 'Free',
+    'password_hint' => 'Leave blank to keep the current password',
+    'select' => 'Select',
+
+    'saved' => 'Saved successfully.',
+    'deleted' => 'Deleted successfully.',
+    'cannot_delete_self' => 'You cannot delete your own account.',
+
+    'level_beginner' => 'Beginner',
+    'level_intermediate' => 'Intermediate',
+    'level_advanced' => 'Advanced',
+    'status_draft' => 'Draft',
+    'status_published' => 'Published',
+
+    'cat_name_en' => 'Name (English)',
+    'cat_name_bn' => 'Name (Bangla)',
+
+    'recent_users' => 'Newest users',
+    'recent_courses' => 'Newest courses',
+    'quick_actions' => 'Quick actions',
+
+    'rep_roles' => 'Users by role',
+    'rep_status' => 'Courses by status',
+    'rep_categories' => 'Courses by category',
+    'total' => 'Total',
+
+    'v_number' => 'Enter a valid number.',
+    'v_max' => 'The text is too long.',
+];

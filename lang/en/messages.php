@@ -1,0 +1,72 @@
+<?php
+
+return [
+    'app_name' => 'EduPro',
+    'tagline' => 'Learn, Practice, Grow',
+
+    'home' => 'Home',
+    'courses' => 'Courses',
+    'about' => 'About',
+    'contact' => 'Contact',
+    'login' => 'Log in',
+    'register' => 'Sign up',
+    'logout' => 'Log out',
+    'dashboard' => 'Dashboard',
+
+    'hero_title' => 'Learn anytime, anywhere',
+    'hero_sub' => 'Join live classes with expert teachers and build skills that open doors.',
+    'start_free' => 'Start learning free',
+
+    'login_title' => 'Welcome back',
+    'login_sub' => 'Log in to continue your classes',
+    'register_title' => 'Create your account',
+    'register_sub' => 'It takes less than a minute',
+    'no_account' => 'New here?',
+    'have_account' => 'Already have an account?',
+    'email' => 'Email',
+    'password' => 'Password',
+    'password_confirm' => 'Confirm password',
+    'name' => 'Full name',
+    'phone' => 'Mobile number',
+    'role' => 'I am a',
+    'student' => 'Student',
+    'teacher' => 'Teacher',
+    'admin' => 'Admin',
+    'remember' => 'Keep me logged in',
+    'auth_failed' => 'Email or password is incorrect.',
+
+    'v_required' => 'This field is required.',
+    'v_email' => 'Enter a valid email address.',
+    'v_unique' => 'This email is already registered.',
+    'v_min' => 'Password must be at least 6 characters.',
+    'v_confirmed' => 'Passwords do not match.',
+
+    'welcome_back' => 'Welcome back',
+    'coming_soon' => 'This section will be added in the next step.',
+
+    // sidebar
+    'menu_users' => 'Users',
+    'menu_courses' => 'Courses',
+    'menu_categories' => 'Categories',
+    'menu_reports' => 'Reports',
+    'menu_settings' => 'Settings',
+    'menu_my_courses' => 'My courses',
+    'menu_live' => 'Live classes',
+    'menu_assignments' => 'Assignments',
+    'menu_quizzes' => 'Quizzes',
+    'menu_students' => 'Students',
+    'menu_certificates' => 'Certificates',
+
+    // dashboard banners and stats
+    'admin_banner' => 'Everything on the platform, in one place',
+    'teacher_banner' => 'Your classes and students, ready for today',
+    'student_banner' => 'Keep learning, keep growing',
+    'stat_users' => 'Total users',
+    'stat_teachers' => 'Teachers',
+    'stat_students' => 'Students',
+    'stat_courses' => 'Courses',
+    'stat_live' => 'Live classes',
+    'stat_assignments' => 'Assignments',
+    'stat_certificates' => 'Certificates',
+    'stat_enrolled' => 'Enrolled courses',
+];

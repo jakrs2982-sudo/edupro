@@ -1,0 +1,58 @@
+/* Bootstrap-এর নীল রঙ বদলে টিল ও কমলা করার ফাইল */
+:root {
+  --bs-primary: #0F766E;
+  --bs-primary-rgb: 15, 118, 110;
+  --bs-link-color: #0F766E;
+  --bs-link-color-rgb: 15, 118, 110;
+  --bs-link-hover-color: #0A3D3A;
+  --bs-body-font-family: 'Hind Siliguri', system-ui, sans-serif;
+  --bs-body-color: #1B2B29;
+  --bs-border-radius: .75rem;
+  --bs-border-color: #D9E7E4;
+}
+
+.btn-primary {
+  --bs-btn-bg: #0F766E;
+  --bs-btn-border-color: #0F766E;
+  --bs-btn-hover-bg: #0A3D3A;
+  --bs-btn-hover-border-color: #0A3D3A;
+  --bs-btn-active-bg: #0A3D3A;
+  --bs-btn-active-border-color: #0A3D3A;
+  --bs-btn-disabled-bg: #0F766E;
+  --bs-btn-disabled-border-color: #0F766E;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #0F766E;
+  --bs-btn-border-color: #0F766E;
+  --bs-btn-hover-bg: #0F766E;
+  --bs-btn-hover-border-color: #0F766E;
+  --bs-btn-active-bg: #0A3D3A;
+  --bs-btn-active-border-color: #0A3D3A;
+}
+
+/* কমলা বাটন: class="btn btn-accent" */
+.btn-accent {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #F97316;
+  --bs-btn-border-color: #F97316;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #EA6A0A;
+  --bs-btn-hover-border-color: #EA6A0A;
+  --bs-btn-active-bg: #EA6A0A;
+  --bs-btn-active-border-color: #EA6A0A;
+}
+
+.text-primary { color: #0F766E !important; }
+.bg-primary { background-color: #0F766E !important; }
+.bg-ink { background-color: #0A3D3A !important; }
+.bg-mint { background-color: #E4F3F0 !important; }
+
+.form-control:focus, .form-select:focus {
+  border-color: #0F766E;
+  box-shadow: 0 0 0 .25rem rgba(15, 118, 110, .2);
+}
+.form-check-input:checked {
+  background-color: #0F766E;
+  border-color: #0F766E;
+}

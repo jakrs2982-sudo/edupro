@@ -1,0 +1,78 @@
+/* পাবলিক ওয়েবসাইটের ডিজাইন (Bootstrap-এর সাথে চলে) */
+.section{padding:72px 0}
+.sec-title{font-size:1.9rem;font-weight:700;color:var(--ink);margin-bottom:6px}
+.bg-mint{background:var(--mint)}
+
+/* navbar */
+.navbar-pub{background:#fff;border-bottom:1px solid var(--line)}
+.navbar-pub .nav-link{font-weight:500;color:var(--text);border-radius:8px;padding:8px 14px}
+.navbar-pub .nav-link:hover{background:var(--mint)}
+.navbar-pub .nav-link.active{color:var(--teal);background:var(--mint)}
+
+/* hero */
+.pub-hero{background:var(--ink);color:#fff;padding:84px 0 110px}
+.pub-hero h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.2;margin-bottom:16px}
+.hero-tag{color:#7FE0D3;font-weight:600;margin-bottom:10px}
+.hero-sub{font-size:1.2rem;color:#CFE8E4;max-width:540px;margin-bottom:28px}
+.live-card{background:#fff;color:var(--text);border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25);border-top:6px solid var(--orange)}
+.live-badge{background:var(--orange);color:#fff;font-size:.8rem;font-weight:700;padding:3px 12px;border-radius:999px}
+.live-thumb{height:150px;border-radius:12px;display:grid;place-items:center;font-size:3.2rem;color:#fff;background:linear-gradient(135deg,var(--teal),var(--ink))}
+
+/* feature strip */
+.feature-strip{margin-top:-44px;position:relative;z-index:2}
+.feature-strip .box{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(10,61,58,.12);padding:20px 12px}
+.feat{display:flex;align-items:center;gap:12px}
+.feat i{font-size:1.8rem;color:var(--teal)}
+.feat strong{display:block;line-height:1.2}
+.feat small{color:var(--muted);line-height:1.2;display:block}
+
+/* course card */
+.course-card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--text);transition:transform .15s,box-shadow .15s}
+.course-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(10,61,58,.12);color:var(--text)}
+.course-tile{height:130px;display:grid;place-items:center;font-size:3.2rem;color:#fff;position:relative}
+.tone-ink{background:linear-gradient(135deg,#0A3D3A,#0F766E)}
+.tone-teal{background:linear-gradient(135deg,#0F766E,#14948A)}
+.tone-orange{background:linear-gradient(135deg,#EA6A0A,#F59E0B)}
+.tone-green{background:linear-gradient(135deg,#166534,#22A05B)}
+.tone-slate{background:linear-gradient(135deg,#334155,#475569)}
+.badge-best{position:absolute;top:10px;right:10px;background:var(--orange);color:#fff;font-size:.78rem;font-weight:600;padding:2px 10px;border-radius:999px}
+.course-body{padding:16px 18px 18px}
+.course-body h3{font-size:1.1rem;font-weight:700;margin-bottom:2px}
+.course-body p{color:var(--muted);margin-bottom:12px}
+.course-meta{display:flex;justify-content:space-between;gap:8px;font-size:.85rem;color:var(--muted)}
+
+/* stats */
+.stats-band{background:var(--teal);color:#fff;padding:48px 0}
+.stats-band .num{font-size:2.4rem;font-weight:700;line-height:1.1}
+
+/* about points, quotes */
+.point{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;font-weight:600}
+.point i{color:var(--teal);margin-right:6px}
+.quote{background:#fff;border-radius:16px;padding:24px}
+.stars{color:var(--orange);margin-bottom:10px}
+.quote .who{display:flex;align-items:center;gap:10px;font-weight:600;margin-top:14px}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center}
+
+/* faq */
+.accordion-button:not(.collapsed){background:var(--mint);color:var(--ink)}
+
+/* cta */
+.cta-band{background:var(--ink);color:#fff;padding:48px 0}
+
+/* inner pages */
+.page-head{background:var(--ink);color:#fff;padding:56px 0}
+.page-head h1{font-size:2.4rem;margin-bottom:4px}
+.page-head p{color:#CFE8E4;margin:0}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.info-card>i{font-size:2rem;color:var(--teal)}
+.info-card h3{font-size:1.2rem;font-weight:700;margin:10px 0 6px}
+.info-card p{color:var(--muted)}
+.info-card p i{color:var(--teal);margin-right:8px}
+
+/* footer */
+.footer-pub{background:var(--ink);color:#CFE8E4}
+.footer-pub h6{color:#fff;margin-bottom:14px}
+.footer-pub li{margin-bottom:8px}
+.footer-pub a{color:#CFE8E4}
+.footer-pub a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);font-size:.9rem}

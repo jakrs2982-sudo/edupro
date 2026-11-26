@@ -1,0 +1,21 @@
+/* Admin প্যানেলের অতিরিক্ত ডিজাইন */
+.dash-main{min-width:0}
+.page-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.page-top h1{font-size:1.6rem;font-weight:700;color:var(--ink);margin:0}
+.panel-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.panel-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.panel-head h2{font-size:1.1rem;font-weight:700;margin:0}
+.panel-card .table{--bs-table-bg:transparent}
+.panel-card thead th{background:var(--mint);color:var(--ink);font-weight:600;border-bottom:0}
+.panel-card td,.panel-card th{padding:12px 16px}
+.badge{font-weight:600;padding:5px 12px;border-radius:999px}
+.role-admin{background:var(--ink);color:#fff}
+.role-teacher{background:var(--teal);color:#fff}
+.role-student{background:#FFEDD5;color:#9A3412}
+.st-published{background:#D1F0EA;color:#0A5C55}
+.st-draft{background:#E8EDEC;color:#4B5D5A}
+.progress{height:10px;background:var(--mint);border-radius:999px}
+.progress-bar{background:var(--teal);border-radius:999px}
+.progress-bar.bar-orange{background:var(--orange)}
+.pagination{--bs-pagination-active-bg:#0F766E;--bs-pagination-active-border-color:#0F766E;--bs-pagination-color:#0F766E}
+.btn-outline-danger{--bs-btn-padding-y:.25rem}

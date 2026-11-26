@@ -1,0 +1,3 @@
+.q-item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.q-options{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;color:var(--muted)}
+.q-options .right{color:var(--teal);font-weight:600}
